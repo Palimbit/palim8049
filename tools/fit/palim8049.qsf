@@ -1,0 +1,7 @@
+# Area measurement: the core alone, every port on a pin, EP4CE22F17C8.
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE22F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY palim8049
+set_global_assignment -name SYSTEMVERILOG_FILE ../../rtl/palim8049.sv
+set_global_assignment -name OPTIMIZATION_MODE BALANCED
+set_global_assignment -name SDC_FILE palim8049.sdc

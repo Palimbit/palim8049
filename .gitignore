@@ -1,0 +1,9 @@
+/build/
+__pycache__/
+*.pyc
+*.bin
+*.rom
+*.ROM
+*.hex
+*.rbf
+*.sof

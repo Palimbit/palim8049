@@ -1,0 +1,10 @@
+* text=auto
+*.sv text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.qsf text eol=lf
+*.sdc text eol=lf
+# Preserve the license text byte for byte.
+LICENSE -text
+.gitattributes text eol=lf
